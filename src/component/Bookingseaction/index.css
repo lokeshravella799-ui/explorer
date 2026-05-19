@@ -1,0 +1,440 @@
+/* Base Layout Configuration */
+.booking-container, .cart-page-container {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+.booking-header, .cart-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-header h2, .cart-header h2 {
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.cart-badge {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Grid & Form Formats */
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .booking-form {
+    grid-template-columns: 1.6fr 1fr;
+  }
+}
+
+.section-title {
+  font-size: 1.25rem;
+  color: #1a1a1a;
+  margin: 0 0 1.25rem 0;
+  border-left: 4px solid #2e7d32; /* Iconic Green Highlight Accent */
+  padding-left: 0.75rem;
+}
+
+.mt-4 { margin-top: 2rem; }
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 480px) {
+  .form-row { grid-template-columns: 1fr 1fr; }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #555555;
+}
+
+.form-group input, .form-group select {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #000000;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Green Interaction Focus Ring */
+.form-group input:focus, .form-group select:focus {
+  outline: none;
+  border-color: #2e7d32;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
+}
+
+/* Terms / Policy Links */
+.policy-agreement {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #666666;
+  margin-top: 1.5rem;
+}
+
+.highlight-text {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* Sidebar Summary Styles */
+.form-sidebar {
+  background-color: #fcfcfc;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.sticky-sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+.sidebar-title { margin-top: 0; margin-bottom: 1rem; font-size: 1.2rem; }
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.divider { border: 0; border-top: 1px solid #e5e5e5; margin: 1rem 0; }
+
+.summary-row.total {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.total-price {
+  color: #2e7d32; /* Accentuation of dynamic costs */
+  font-size: 1.4rem;
+}
+
+/* Button Implementations */
+.btn-primary {
+  background-color: #2e7d32; /* Core Branding Green */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover { background-color: #1b5e20; }
+
+.btn-secondary {
+  background-color: transparent;
+  color: #c62828;
+  border: 1px solid #c62828;
+  border-radius: 6px;
+  padding: 0.9rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover { background-color: #ffebee; }
+
+/* --- Cart Component Block Styles --- */
+.cart-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .cart-card { grid-template-columns: 320px 1fr; }
+}
+
+.cart-image-section {
+  position: relative;
+  min-height: 200px;
+  background-color: #f7f7f7;
+}
+
+.destination-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.transport-tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: rgba(46, 125, 50, 0.9);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.cart-details-section {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cart-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px dashed #e2e8f0;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.route-label {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: #718096;
+  font-weight: bold;
+}
+
+.destination-title {
+  margin: 0.2rem 0 0 0;
+  font-size: 1.6rem;
+  color: #2d3748;
+}
+
+.cart-status-pill {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #a5d6a7;
+}
+
+/* Information Layout metrics inside Cart view */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 550px) {
+  .info-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.info-label {
+  font-size: 0.8rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.info-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+/* Footer Section of Cart Card */
+.cart-footer-summary {
+  background-color: #f8fafc;
+  padding: 1.25rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .cart-footer-summary {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.cart-pricing-summary {
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.cart-final-price {
+  display: block;
+  font-size: 1.6rem;
+  color: #2e7d32; /* Final transactional highlight cost styling */
+}
+
+.cart-action-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.spec-btn {
+  width: auto;
+  white-space: nowrap;
+}
+
+.guarantee-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #888888;
+  margin-top: 0.5rem;
+}
+
+/* NEW STYLES FOR PASSENGER DETAILS AND MULTIPLE TRIPS */
+.passenger-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.passenger-detail-card {
+  background: #f9fafb;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.passenger-detail-card h4 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #2e7d32;
+  font-size: 1rem;
+}
+
+.passenger-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.passenger-chip {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.summary-destination {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed #e5e5e5;
+}
+
+.summary-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.summary-destination h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.view-cart-btn {
+  background: transparent;
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.view-cart-btn:hover {
+  background: #e8f5e9;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.add-new-trip {
+  text-align: center;
+  margin-top: 1rem;
+  padding: 2rem 0;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.add-trip-btn {
+  display: inline-block;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 4rem 0;
+  color: #666;
+}
+
+.empty-cart p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.cart-card {
+  margin-bottom: 0;
+}

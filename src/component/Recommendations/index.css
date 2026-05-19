@@ -1,0 +1,304 @@
+/* Global Reset to ensure everything is white */
+body, html {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff !important; /* Force background to white */
+}
+
+.rec-page {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #ffffff; /* Page container background */
+    min-height: 100vh; /* Ensures it covers the full height of the screen */
+}
+
+/* Optional: If you had a dark background on the "Not Found" container, reset it here */
+.not-found-container {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffffff; /* Match the page background */
+    margin-top: 20px;
+}
+
+/* Ensure the title and subtitle are dark enough to be seen on white */
+.rec-title {
+    text-align: center;
+    font-size: 42px;
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333; /* Dark color for title */
+}
+
+.rec-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 50px;
+}
+.rec-page {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rec-title {
+    text-align: center;
+    font-size: 42px;
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.rec-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* Filters Row */
+.filters-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.dropdown-container {
+    position: relative;
+    width: 180px;
+}
+
+.dropdown-header {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.dropdown-header.active { border-color: #10b981; }
+
+.dropdown-list {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    width: 100%;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    z-index: 100;
+    overflow: hidden;
+}
+
+.search-wrapper {
+    padding: 8px;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-wrapper input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 13px;
+    padding: 4px;
+}
+
+.dropdown-item {
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dropdown-item:hover { background: #f9f9f9; }
+
+.dropdown-item.selected {
+    background: #10b981;
+    color: white;
+}
+
+/* Card Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+@media screen and (max-width: 1200px) {
+    .grid-container { grid-template-columns: repeat(3, 1fr); }
+}
+@media screen and (max-width: 900px) {
+    .grid-container { grid-template-columns: repeat(2, 1fr); }
+}
+@media screen and (max-width: 600px) {
+    .grid-container { grid-template-columns: 1fr; }
+    .filters-row { justify-content: center; }
+}
+
+.dest-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.dest-card:hover { transform: translateY(-5px); }
+
+.img-box {
+    position: relative;
+    height: 200px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #10b981;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.info-box { padding: 20px; }
+
+.info-box h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.loc-text {
+    color: #e91e63;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.arrow.down::after { content: '▼'; font-size: 10px; color: #999; }
+.arrow.up::after { content: '▲'; font-size: 10px; color: #10b981; }
+/* Not Found State Styling */
+.not-found-container {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.not-found-img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.not-found-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.not-found-container p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.clear-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    background: #059669;
+    transform: scale(1.05);
+}
+
+/* Ensure the options list can scroll if there are many countries */
+.options-scroll {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.options-scroll::-webkit-scrollbar {
+    width: 5px;
+}
+
+.options-scroll::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 10px;
+}
+.main-footer {
+  background: #111;
+  border-top: none;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.7);
+  width: 100%;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-logo {
+  font-weight: 700;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
